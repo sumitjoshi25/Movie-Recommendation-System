@@ -1,33 +1,45 @@
 # Movie Recommendation System
 
 ## 📌 Problem Statement
-With a large number of movies available, users often find it difficult to choose what to watch.
-This project aims to build a recommendation system that suggests movies based on user preferences
-and similarity between movies.
+
+With a large number of movies available, users often find it difficult to decide what to watch.
+This project builds a recommendation system that suggests movies based on similarity between movies and user preferences.
 
 ## 📂 Dataset
-- Movie metadata dataset (Kaggle / public dataset)
-- Includes movie titles, genres, and descriptions
+
+Dataset Source:
+https://www.kaggle.com/datasets/parasharmanas/movie-recommendation-system
+
+Download the dataset and place it inside the **dataset/** folder before running the notebook.
 
 ## 🛠 Tools & Technologies
-- Python
-- NumPy
-- Pandas
-- Scikit-learn
+
+* Python
+* NumPy
+* Pandas
+* Scikit-learn
 
 ## 🔍 Approach
-- Data preprocessing and cleaning
-- Feature extraction from movie metadata
-- Similarity calculation using cosine similarity
-- Generating personalized movie recommendations
+
+* Data preprocessing and cleaning
+* Feature extraction from movie metadata
+* Similarity calculation using **Cosine Similarity**
+* Generating movie recommendations
 
 ## 🤖 Recommendation Technique
-- Content-Based Filtering
+
+* **Content-Based Filtering**
 
 ## 📊 Output
-- Top recommended movies similar to the selected movie
+
+The system recommends **top similar movies** based on the selected movie.
 
 ## 🚀 How to Run
-```bash
+
+Install dependencies:
+
 pip install -r requirements.txt
-python main.py
+
+Open the notebook:
+
+jupyter notebook movie_recommendation.ipynb
